@@ -23,9 +23,6 @@ Python-based pacemaker Device Control Module (DCM) with login, user management, 
 ### [Image Decompressor – Public](https://github.com/acosta3/Image-Decompressor-Public)
 Hardware implementation of an image decompressor, including RTL, simulation testbenches, C software model, and synthesis/board files.
 
-### [Image Decompressor – Private](https://github.com/acosta3/Image-Decompressor)
-Private source repository for the full Image Decompressor project, including code, experiments, and internal documentation.
-
 ---
 
 ## 🗺️ Spatial Computing
